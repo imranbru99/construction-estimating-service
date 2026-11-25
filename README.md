@@ -1,14 +1,14 @@
-# Peakload Hauling Co. — Laravel 13 + Filament 3 Website, ERP & AI
+# Ledgerline Estimating — Laravel 13 + Filament 3 Website, ERP & AI
 
-Production-ready SME platform for a Denver / Colorado Front Range **dump truck hauling** company: public marketing site, Filament admin ERP, knowledge base, and AI assistants for chat, content, automation ideas, and troubleshooting.
+Production-ready SME platform for a Metro Atlanta **construction estimating / quantity takeoff** firm: public marketing site, Filament admin ERP, knowledge base, and AI assistants for chat, content, automation ideas, and troubleshooting.
 
 ## Features
 - 🏠 Premium public site (hero, services, about, dashboard preview, contact)
-- 🚚 Service detail pages for dirt haul, aggregate delivery, spoil, demo debris, site transport & same-day dispatch
+- 📐 Service detail pages for conceptual estimates, detailed takeoffs, CSI bid packages, TI estimating, change orders & bid-day review
 - 📰 Blog / knowledge content with seeded posts
 - 📬 Contact form that stores leads in the database
 - 💬 Floating WhatsApp button + public AI chatbot widget
-- 🗂️ Filament ERP at `/admin` (customers, haul jobs, inventory, invoices, payments, appointments)
+- 🗂️ Filament ERP at `/admin` (customers, estimate jobs, product catalog, invoices, payments, appointments)
 - 👥 Roles: Admin, Manager, Staff
 - 📊 Reports dashboard with stats + charts
 - ⚙️ Settings page for company phone, WhatsApp, tax rate, and more
@@ -20,15 +20,15 @@ Production-ready SME platform for a Denver / Colorado Front Range **dump truck h
 - Laravel 13
 - Filament 3
 - Livewire + Alpine.js
-- Tailwind-friendly public CSS (custom Peakload theme)
+- Tailwind-friendly public CSS (custom Ledgerline theme)
 - MySQL or SQLite
 - Spatie Laravel Permission
 - OpenAI API with Gemini fallback keys (demo FAQ mode when keys are empty)
 
 ## Installation
 ```bash
-git clone https://github.com/imranbru99/hauling-company.git
-cd hauling-company
+git clone https://github.com/imranbru99/construction-estimating-service.git
+cd construction-estimating-service
 composer install
 copy .env.example .env   # Windows
 php artisan key:generate
@@ -51,19 +51,19 @@ GEMINI_API_KEY=
 ```
 
 ## Screenshots / Visual Dashboard
-![Dump truck on haul route](https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1600&q=80)
+![Blueprint takeoff on desk](https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=80)
 
-![Construction site excavation](https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80)
+![Construction estimating spreadsheets](https://images.unsplash.com/photo-1504307652234-7c0a3cf23d2b?auto=format&fit=crop&w=1600&q=80)
 
-![Aggregate and rock stockpile](https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1600&q=80)
+![Construction plans and bid documents](https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=80)
 
-![Heavy equipment staging yard](https://images.unsplash.com/photo-1581094271901-8022df4466f9?auto=format&fit=crop&w=1600&q=80)
+![Conceptual estimating workspace](https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=80)
 
 ## Live Demo
 Placeholder — deploy to your host and share the public URL + `/admin` demo credentials.
 
 ## SEO-optimized repo description suggestion
-`Peakload Hauling Co. — Laravel 13 + Filament 3 website, ERP, and AI chatbot for US dump truck hauling (dirt, aggregate, spoil, demo debris).`
+`Ledgerline Estimating — Laravel 13 + Filament 3 website, ERP, and AI for US construction estimating and quantity takeoff firms.`
 
 ---
 

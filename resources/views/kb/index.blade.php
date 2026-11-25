@@ -4,9 +4,9 @@
 <section class="section">
     <div class="wrap">
         <h2>Knowledge Base</h2>
-        <p class="lede">Common issues, hauling guides, admin manual notes, and troubleshooting for Peakload dump-truck operations.</p>
+        <p class="lede">Common issues, estimating guides, admin manual notes, and troubleshooting for Ledgerline operations.</p>
         @foreach($articles as $category => $items)
-            <h3 style="font-family:var(--font-display);text-transform:uppercase;margin:2rem 0 .8rem">{{ str_replace('_',' ', ucfirst($category)) }}</h3>
+            <h3 style="font-family:var(--font-display);margin:2rem 0 .8rem;font-weight:700">{{ str_replace('_',' ', ucfirst($category)) }}</h3>
             <div class="grid-2">
                 @foreach($items as $article)
                     <a class="panel" href="{{ route('knowledge.show', $article->slug) }}">

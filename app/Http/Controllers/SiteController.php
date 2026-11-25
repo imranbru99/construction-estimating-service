@@ -57,7 +57,7 @@ class SiteController extends Controller
 
         ContactMessage::query()->create($data);
 
-        return back()->with('success', 'Thanks! Peakload will follow up within one business day.');
+        return back()->with('success', 'Thanks! Ledgerline Estimating will follow up within one business day.');
     }
 
     public function blog(): View
@@ -104,41 +104,41 @@ class SiteController extends Controller
     protected function serviceCatalog(): array
     {
         return [
-            'dirt-fill-hauling' => [
-                'title' => 'Dirt & Fill Hauling',
-                'summary' => 'Export cut material or import engineered fill with weighed dump tickets.',
-                'body' => 'Peakload stages end-dump and tri-axle trucks for cut/fill cycles on Front Range jobsites. We coordinate dump destinations, track tonnage tickets, and keep loaders fed so excavators are never waiting on trucks.',
-                'image' => 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1600&q=80',
+            'conceptual-schematic-estimates' => [
+                'title' => 'Conceptual / Schematic Estimates',
+                'summary' => 'Early-budget narratives from sketches, BIM LOD 200, or narrative specs before drawings are final.',
+                'body' => 'Ledgerline turns incomplete information into defendable square-foot and assembly-level budgets for Metro Atlanta owners and GCs. We document assumptions, flag long-lead divisions, and deliver CSI-aligned summaries your team can carry into design development.',
+                'image' => 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=80',
             ],
-            'aggregate-delivery' => [
-                'title' => 'Aggregate Delivery',
-                'summary' => 'Road base, rock, sand, and recycled concrete delivered to the pad.',
-                'body' => 'Order by the ton or by the load. Peakload sources common Front Range aggregates and drops them where your crew needs them — driveways, pads, trenches, and staging yards included.',
-                'image' => 'https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1600&q=80',
+            'detailed-quantity-takeoffs' => [
+                'title' => 'Detailed Quantity Takeoffs',
+                'summary' => 'Digital measurement on PDF plans with itemized sheets tied to your bid format.',
+                'body' => 'We measure areas, lengths, counts, and volumes from construction drawings using structured takeoff workflows. Deliverables include division roll-ups, export-friendly spreadsheets, and notes on plan conflicts — ready for your pricing template or ours.',
+                'image' => 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=80',
             ],
-            'construction-spoil' => [
-                'title' => 'Construction Spoil Removal',
-                'summary' => 'Keep excavations clear with staged dump-truck cycles off the site.',
-                'body' => 'From foundation digs to utility trenches, we haul spoil to approved facilities. Tell us soil type and access constraints and we will size the truck and dump plan before the first load leaves.',
-                'image' => 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80',
+            'csi-division-bid-packages' => [
+                'title' => 'CSI Division Bid Packages',
+                'summary' => 'Trade-scoped quantity packages aligned to MasterFormat divisions for sub outreach.',
+                'body' => 'Need Division 03 concrete only, or divisions 09–10 for a TI bid? Ledgerline packages measured quantities, clarifications, and scope boundaries so subs quote apples-to-apples. We align naming with CSI conventions your Atlanta subs already recognize.',
+                'image' => 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=80',
             ],
-            'demo-debris-hauling' => [
-                'title' => 'Demo Debris Hauling',
-                'summary' => 'Move demolition debris and mixed construction waste with the right dump ticket.',
-                'body' => 'Peakload hauls demo loads that fit dump-truck specs — concrete chunks, asphalt millings, and mixed C&D when the receiving facility allows. We confirm dump fees and material rules up front so there are no surprises at the gate.',
-                'image' => 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80',
+            'remodel-tenant-improvement-estimating' => [
+                'title' => 'Remodel & Tenant Improvement Estimating',
+                'summary' => 'Fast-turn estimates for office refresh, retail build-outs, and occupied remodels.',
+                'body' => 'TI schedules compress fast. We prioritize phased takeoffs, alternates, and allowance tracking so you can negotiate with landlords and tenants without re-measuring every revision. Phasing and after-hours assumptions are spelled out on the cover sheet.',
+                'image' => 'https://images.unsplash.com/photo-1504307652234-7c0a3cf23d2b?auto=format&fit=crop&w=1600&q=80',
             ],
-            'site-material-transport' => [
-                'title' => 'Site Material Transport',
-                'summary' => 'Shuttle rock, dirt, and stockpile material between pads and yards.',
-                'body' => 'Need material moved from stockpile A to pad B without leaving the project? We run short-haul cycles with trucks sized for site roads and turnarounds.',
-                'image' => 'https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1600&q=80',
+            'change-order-pricing-support' => [
+                'title' => 'Change Order Pricing Support',
+                'summary' => 'Documented deltas when scope shifts mid-job — quantities, unit reasoning, and backup.',
+                'body' => 'When RFIs rewrite the plan set, Ledgerline re-measures affected areas and produces change-order worksheets your PM can attach to T&M or lump-sum requests. We highlight what changed, not just the new total, so owners see the logic.',
+                'image' => 'https://images.unsplash.com/photo-1565008576549-57569a493462?auto=format&fit=crop&w=1600&q=80',
             ],
-            'same-day-dispatch' => [
-                'title' => 'Same-Day Truck Dispatch',
-                'summary' => 'When a loader is waiting, Peakload can often put a truck on the road today.',
-                'body' => 'Call early with address, material, and dump preference. Subject to fleet availability across Denver, Aurora, Boulder, and Colorado Springs corridors.',
-                'image' => 'https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1600&q=80',
+            'bid-day-strategy-peer-review' => [
+                'title' => 'Bid-Day Strategy & Peer Review',
+                'summary' => 'Second-set eyes on spreadsheets, sub coverage, and division gaps before you hit send.',
+                'body' => 'On bid morning, Ledgerline reviews your recap sheet against takeoff totals, spots missing scope, and suggests leveling notes when sub quotes diverge. Think of it as an estimating pit crew for high-stakes Atlanta lettings.',
+                'image' => 'https://images.unsplash.com/photo-1521737716860-874791f901b2?auto=format&fit=crop&w=1600&q=80',
             ],
         ];
     }

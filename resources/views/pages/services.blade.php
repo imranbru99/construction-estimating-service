@@ -1,18 +1,18 @@
 ﻿@extends('layouts.app')
-@section('title', 'Dump Truck Hauling Services')
+@section('title', 'Construction Estimating Services')
 @section('content')
 <section class="section">
     <div class="wrap">
         <h2>Services</h2>
-        <p class="lede">Peakload moves dirt, rock, spoil, and demo debris across Denver, Aurora, Boulder, Colorado Springs, and the Front Range.</p>
+        <p class="lede">Ledgerline supports conceptual budgets through bid-day review for GCs, specialty contractors, and developers across Atlanta and Metro Atlanta.</p>
         <div class="grid-3">
             @foreach([
-                ['dirt-fill-hauling','Dirt & Fill Hauling','https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80'],
-                ['aggregate-delivery','Aggregate Delivery','https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80'],
-                ['construction-spoil','Construction Spoil Removal','https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80'],
-                ['demo-debris-hauling','Demo Debris Hauling','https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80'],
-                ['site-material-transport','Site Material Transport','https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1200&q=80'],
-                ['same-day-dispatch','Same-Day Truck Dispatch','https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1200&q=80'],
+                ['conceptual-schematic-estimates','Conceptual / Schematic Estimates','https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80'],
+                ['detailed-quantity-takeoffs','Detailed Quantity Takeoffs','https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80'],
+                ['csi-division-bid-packages','CSI Division Bid Packages','https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80'],
+                ['remodel-tenant-improvement-estimating','Remodel & Tenant Improvement Estimating','https://images.unsplash.com/photo-1504307652234-7c0a3cf23d2b?auto=format&fit=crop&w=1200&q=80'],
+                ['change-order-pricing-support','Change Order Pricing Support','https://images.unsplash.com/photo-1565008576549-57569a493462?auto=format&fit=crop&w=1200&q=80'],
+                ['bid-day-strategy-peer-review','Bid-Day Strategy & Peer Review','https://images.unsplash.com/photo-1521737716860-874791f901b2?auto=format&fit=crop&w=1200&q=80'],
             ] as [$slug,$title,$img])
                 <a class="service-tile" href="{{ route('services.show', $slug) }}">
                     <img src="{{ $img }}" alt="{{ $title }}">

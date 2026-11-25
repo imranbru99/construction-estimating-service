@@ -1,15 +1,15 @@
 ﻿@extends('layouts.app')
-@section('title', 'About Peakload')
+@section('title', 'About Ledgerline Estimating')
 @section('content')
 <section class="section">
     <div class="wrap grid-2">
         <div>
-            <h2>Built for the haul</h2>
-            <p class="lede">Peakload Hauling Co. is a Denver Front Range SME focused on dump-truck dirt haul-away, aggregate delivery, construction spoil, and demo debris. We grew out of drivers who refused to show up without a clear dump plan — and that discipline still defines every job packet.</p>
-            <p class="lede">Our field teams load, haul, and tip. Our office runs dispatch, inventory, and invoicing in a unified ERP so customers get clear timelines and clean paperwork.</p>
+            <h2>Built for precon pressure</h2>
+            <p class="lede">Ledgerline Estimating is a Metro Atlanta SME focused on construction quantity takeoffs, CSI division packages, and bid support for contractors who cannot afford spreadsheet drift. We started as estimators tired of untraceable numbers — that discipline still defines every deliverable cover sheet.</p>
+            <p class="lede">Our takeoff team measures and structures. Our office runs job workflow, service products, and invoicing in a unified ERP so clients get clear turnarounds and audit-friendly outputs.</p>
         </div>
         <div>
-            <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?auto=format&fit=crop&w=1400&q=80" alt="Dump truck on a construction site" style="width:100%;height:360px;object-fit:cover;">
+            <img src="https://images.unsplash.com/photo-1504307652234-7c0a3cf23d2b?auto=format&fit=crop&w=1400&q=80" alt="Estimator reviewing construction plans and spreadsheets" style="width:100%;height:360px;object-fit:cover;border-radius:.35rem;">
         </div>
     </div>
 </section>

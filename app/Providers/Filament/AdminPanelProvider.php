@@ -26,7 +26,7 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
-            ->brandName('Peakload Hauling')
+            ->brandName('Ledgerline Estimating')
             ->colors([
                 'primary' => Color::hex('#e8a317'),
                 'gray' => Color::Slate,

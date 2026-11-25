@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "imranbru99/construction-estimating-service",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
+    "description": "Ledgerline Estimating — Laravel 13 + Filament 3 SME construction estimating platform.",
     "keywords": ["laravel", "framework"],
     "license": "MIT",
     "require": {

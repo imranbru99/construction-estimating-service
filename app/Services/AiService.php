@@ -11,36 +11,36 @@ class AiService
     /** @var array<int, array{q: string, a: string}> */
     protected array $faq = [
         [
-            'q' => 'cost price estimate ton load haul dirt',
-            'a' => 'Front Range dump-truck hauling is usually quoted per load or per ton plus dump fees. Distance to dump, truck size, wait time, and material type all matter. Call (303) 555-0172 with the address and material for a same-day estimate.',
+            'q' => 'cost price rate takeoff estimate budget square foot',
+            'a' => 'Estimating fees depend on drawing quality, number of sheets, CSI divisions included, and turnaround. Conceptual budgets are priced differently than full digital takeoffs. Call (404) 555-0187 or email plans for a scope-based quote within one business day.',
         ],
         [
-            'q' => 'truck size tri axle end dump capacity',
-            'a' => 'Peakload runs end dumps and tri-axles sized for dirt, rock, and spoil. Typical loads depend on material density and legal weight — we match the truck to site access and the receiving facility.',
+            'q' => 'quantity takeoff spreadsheet digital measure pdf plans',
+            'a' => 'Ledgerline delivers itemized takeoffs from PDF or Revit exports — areas, linear feet, counts, and volumes with division roll-ups. You receive spreadsheet-friendly outputs plus notes on plan conflicts and missing details.',
         ],
         [
-            'q' => 'services dirt gravel aggregate spoil demo delivery',
-            'a' => 'Peakload offers dirt & fill hauling, aggregate delivery, construction spoil removal, demo debris hauling, on-site material transport, and same-day dispatch across Denver and the Front Range.',
+            'q' => 'services conceptual csi division bid change order',
+            'a' => 'We offer conceptual/schematic estimates, detailed quantity takeoffs, CSI division bid packages, remodel & TI estimating, change order pricing support, and bid-day strategy & peer review across Metro Atlanta.',
         ],
         [
-            'q' => 'dump ticket landfill facility fee',
-            'a' => 'We confirm dump destinations and gate fees before the first load. Clean dirt, rock, concrete, and mixed C&D may go to different facilities — tell us the material so tickets stay clean.',
+            'q' => 'csi masterformat division trade package subcontractor',
+            'a' => 'Bid packages follow MasterFormat-style divisions so subs can quote consistently. Tell us which divisions you need scoped and we align naming with your bid template or our standard CSI breakdown.',
         ],
         [
-            'q' => 'schedule appointment dispatch contact same day',
-            'a' => 'Call or text (303) 555-0172, use the contact form, or WhatsApp us. Denver metro and Front Range dispatches are often available within 1–2 business days; same-day when the fleet has open slots.',
+            'q' => 'schedule turnaround bid date rush contact',
+            'a' => 'Use the contact form, WhatsApp, or call (404) 555-0187. Typical turnarounds are 2–5 business days for mid-size takeoffs; rush slots when estimator capacity allows before bid date.',
         ],
         [
-            'q' => 'wait time standby demurrage loader',
-            'a' => 'Quoted rates assume reasonable load/unload cycles. Extended standby waiting on a loader or gate can add hourly charges — we flag that on the ticket and the invoice.',
+            'q' => 'bid day review leveling sub quotes peer',
+            'a' => 'Bid-day support includes recap review, missing-scope checks, and suggestions when sub quotes are uneven. Send your spreadsheet and takeoff summary the morning of — we aim for a fast written review.',
         ],
         [
-            'q' => 'service area denver aurora boulder colorado springs',
-            'a' => 'Peakload covers Denver, Aurora, Boulder, Colorado Springs, and surrounding Front Range corridors. Ask about staging for multi-day excavation cycles.',
+            'q' => 'service area atlanta metro marietta decatur',
+            'a' => 'Ledgerline supports contractors, developers, and design-build teams in Atlanta, Marietta, Decatur, Sandy Springs, and greater Metro Atlanta. Remote takeoff delivery is standard; site walk-throughs by appointment.',
         ],
         [
-            'q' => 'aggregate gravel road base sand delivery',
-            'a' => 'We deliver common Front Range aggregates — road base, gravel, sand, and recycled concrete — by the ton or load. Share product and drop location for timing.',
+            'q' => 'value engineering ve review savings alternate',
+            'a' => 'Value engineering reviews compare assembly alternates against measured quantities — not guesswork. Ask about VE worksheets bundled with conceptual or detailed estimates.',
         ],
     ];
 
@@ -85,10 +85,10 @@ class AiService
     public function generate(string $type, string $prompt): string
     {
         $message = match ($type) {
-            'blog' => "Write a concise SEO blog post outline and intro for a dump truck hauling company about: {$prompt}",
-            'description' => "Write a compelling product/service description for dump truck hauling: {$prompt}",
-            'automation' => "Suggest 5 practical AI automations for a hauling SME ERP related to: {$prompt}",
-            'troubleshoot' => "Troubleshoot this dump truck hauling operations issue with clear steps: {$prompt}",
+            'blog' => "Write a concise SEO blog post outline and intro for a US construction estimating firm about: {$prompt}",
+            'description' => "Write a compelling product/service description for construction quantity takeoff and estimating: {$prompt}",
+            'automation' => "Suggest 5 practical AI automations for a construction estimating SME ERP related to: {$prompt}",
+            'troubleshoot' => "Troubleshoot this construction estimating workflow issue with clear steps: {$prompt}",
             default => $prompt,
         };
 
@@ -120,7 +120,7 @@ class AiService
             return $best;
         }
 
-        return 'Thanks for reaching Peakload Hauling Co. We haul dirt, rock, spoil, and demo debris across Denver and the Front Range. Ask about truck sizes, tonnage pricing, dump tickets, aggregate delivery, or scheduling—or call (303) 555-0172 to book a haul.';
+        return 'Thanks for reaching Ledgerline Estimating. We support conceptual budgets, detailed takeoffs, CSI bid packages, TI estimating, change orders, and bid-day review across Metro Atlanta. Ask about turnaround, division scope, or pricing—or call (404) 555-0187.';
     }
 
     protected function callOpenAi(string $message, string $key): string
@@ -132,7 +132,7 @@ class AiService
                 'messages' => [
                     [
                         'role' => 'system',
-                        'content' => 'You are the Peakload Hauling Co. assistant for a Denver / Colorado Front Range dump truck hauling company. Be concise, practical, and focused on dirt haul-away, aggregate delivery, construction spoil, demo debris, truck dispatch, and dump tickets. Never invent illegal claims.',
+                        'content' => 'You are the Ledgerline Estimating assistant for a Metro Atlanta US construction estimating and quantity takeoff service. Be concise, practical, and focused on CSI divisions, takeoffs, bid packages, conceptual estimates, change orders, and bid-day support. Never invent illegal claims or guaranteed bid outcomes.',
                     ],
                     ['role' => 'user', 'content' => $message],
                 ],
@@ -152,7 +152,7 @@ class AiService
                 'contents' => [
                     [
                         'parts' => [
-                            ['text' => "You are Peakload Hauling Co. assistant (Denver dump truck hauling). Answer briefly:\n{$message}"],
+                            ['text' => "You are Ledgerline Estimating assistant (Metro Atlanta construction estimating). Answer briefly:\n{$message}"],
                         ],
                     ],
                 ],
